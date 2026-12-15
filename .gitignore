@@ -1,6 +1,7 @@
 # Dữ liệu ảnh & kết quả huấn luyện
 data/
 runs/
+yolov8n.pt
 
 #File nháp & ảnh test tạm
 *.jpg

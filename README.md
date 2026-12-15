@@ -9,12 +9,12 @@
 
 ## 1. Giới thiệu bài toán
 
-Dự án xây dựng hệ thống nhận diện biển số xe Việt Nam theo thời gian thực (hỗ trợ cả biển dài 1 dòng của ô tô và biển vuông 2 dòng của xe máy/ô tô) theo hướng tiếp cận **2 giai đoạn (Two-stage Pipeline)**, hướng tới bài toán quản lý xe ra/vào bãi đỗ xe:
+Dự án xây dựng hệ thống nhận diện biển số xe Việt Nam theo thời gian thực (hỗ trợ cả biển dài 1 dòng của ô tô và biển vuông 2 dòng của xe máy/ô tô) hướng tới bài toán quản lý xe ra/vào bãi đỗ xe:
 
 ```text
 Ảnh / Video đầu vào
    └─► [1] YOLOv8n (Detection)       : Tìm tọa độ khung bao biển số (x1, y1, x2, y2)
-          └─► [2] Tiền xử lý ảnh     : Cắt biển số (+4% padding); tách & nối ngang biển 2 dòng -> 1 dòng
+          └─► [2] Tiền xử lý ảnh     : Cắt biển số; tách & nối ngang biển 2 dòng -> 1 dòng
                  └─► [3] CRNN + CTC  : Nhận diện chuỗi ký tự (tự cài đặt bằng PyTorch)
                         └─► [4] Demo : Giao diện quản lý bãi đỗ xe (Streamlit + SQLite)
 ```
