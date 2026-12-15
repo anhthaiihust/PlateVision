@@ -1,0 +1,15 @@
+# Dữ liệu ảnh & kết quả huấn luyện
+data/
+runs/
+
+#File nháp & ảnh test tạm
+*.jpg
+*.png
+test_opencv.py
+src/detection/test_crop.py
+
+#Cache Python && cấu hình IDE + AI
+__pycache__/
+*.pyc
+.vscode/
+GEMINI.md
